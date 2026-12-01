@@ -6,7 +6,7 @@ A live 3D rainbow trefoil: one loop, three crossings. Drag it, recast it as a wo
 
 ![Rainbow trefoil in the white studio](docs/social.png)
 
-![Studio demo](docs/demo.gif)
+![Studio demo](docs/demo.webp)
 
 ![Word recast as candy letters](docs/word.png)
 
@@ -43,7 +43,7 @@ z = −sin 3t
 
 Eight uses `(2 + cos 2t) · (cos 3t, sin 3t)` with `z = sin 4t`. Cinq is the `(2, 5)` torus knot. Vertex colors walk the candy spectrum; Word and Mark trace a silhouette and extrude it to the same tube diameter.
 
-[Trefoil knot](https://en.wikipedia.org/wiki/Trefoil_knot) · [Figure-eight knot](https://en.wikipedia.org/wiki/Figure-eight_knot_(mathematics)) · [Cinquefoil knot](https://en.wikipedia.org/wiki/Cinquefoil_knot) · [TubeGeometry](https://threejs.org/docs/#api/en/geometries/TubeGeometry)
+[Trefoil knot](https://en.wikipedia.org/wiki/Trefoil_knot) · [Figure-eight knot](https://en.wikipedia.org/wiki/Figure-eight_knot_%28mathematics%29) · [Cinquefoil knot](https://en.wikipedia.org/wiki/Cinquefoil_knot) · [TubeGeometry](https://threejs.org/docs/#api/en/geometries/TubeGeometry)
 
 ## Controls
 
