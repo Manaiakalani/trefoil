@@ -1,10 +1,17 @@
-# trefoil
+<div align="center">
+  <img src="public/favicon.svg" alt="trefoil logo" width="96" />
+  <h1>trefoil</h1>
+  <p>
+    <a href="#quick-start">Quick start</a> &middot;
+    <a href="#how-it-works">How it works</a> &middot;
+    <a href="#license">License</a>
+  </p>
+  <img src="docs/social.png" alt="Rainbow trefoil in the white studio" width="800" />
+</div>
 
 [Live](https://manaiakalani.github.io/trefoil/) · [MIT](LICENSE)
 
 A live 3D rainbow trefoil: one loop, three crossings. Drag it, recast it as a word, or drop a logo. Same candy studio.
-
-![Rainbow trefoil in the white studio](docs/social.png)
 
 ![Studio demo](docs/demo.webp)
 
