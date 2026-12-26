@@ -12,7 +12,7 @@
       content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' ws: wss:; worker-src 'self' blob:; base-uri 'self'; form-action 'self'"
     />
     <meta name="color-scheme" content="light" />
-    <title>trefoil</title>
+    <title>trefoil — 3D rainbow trefoil studio</title>
     <link rel="canonical" href="https://manaiakalani.github.io/trefoil/" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -20,25 +20,79 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta
       name="description"
-      content="A live 3D rainbow trefoil — one loop, three crossings. Recast it as a word or a logo."
+      content="A live 3D rainbow trefoil studio: drag the knot, recast it as a word or a logo, and export a frame, GLB, or STL. Built with Three.js and WebGL."
     />
-    <meta property="og:title" content="trefoil" />
+    <meta name="author" content="Manaiakalani" />
+    <meta name="application-name" content="trefoil" />
+    <meta name="robots" content="index,follow" />
+    <meta property="og:site_name" content="trefoil" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="trefoil — 3D rainbow trefoil studio" />
     <meta
       property="og:description"
-      content="A live 3D rainbow trefoil — one loop, three crossings. Recast it as a word or a logo."
+      content="A live 3D rainbow trefoil studio: drag the knot, recast it as a word or a logo, and export a frame, GLB, or STL."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://manaiakalani.github.io/trefoil/" />
     <meta property="og:image" content="https://manaiakalani.github.io/trefoil/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Rainbow trefoil knot rendered in a white studio"
+    />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="trefoil" />
+    <meta name="twitter:title" content="trefoil — 3D rainbow trefoil studio" />
     <meta
       name="twitter:description"
-      content="A live 3D rainbow trefoil — one loop, three crossings."
+      content="A live 3D rainbow trefoil studio: drag the knot, recast it as a word or a logo, and export a frame, GLB, or STL."
     />
     <meta name="twitter:image" content="https://manaiakalani.github.io/trefoil/og.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Rainbow trefoil knot rendered in a white studio"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://manaiakalani.github.io/trefoil/#website",
+            "url": "https://manaiakalani.github.io/trefoil/",
+            "name": "trefoil",
+            "description": "A live 3D rainbow trefoil studio: drag the knot, recast it as a word or a logo, and export a frame, GLB, or STL.",
+            "inLanguage": "en",
+            "publisher": {
+              "@type": "Person",
+              "name": "Manaiakalani",
+              "url": "https://github.com/Manaiakalani"
+            }
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://manaiakalani.github.io/trefoil/#app",
+            "name": "trefoil",
+            "url": "https://manaiakalani.github.io/trefoil/",
+            "description": "An interactive 3D trefoil knot studio built with Three.js and WebGL. Switch between trefoil, figure-eight, and cinquefoil knots, recast the curve as a word or a logo, and export PNG, GLB, or STL.",
+            "applicationCategory": "DesignApplication",
+            "applicationSubCategory": "3D modeling and generative art",
+            "operatingSystem": "Any modern web browser",
+            "browserRequirements": "Requires JavaScript and WebGL",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "license": "https://opensource.org/licenses/MIT",
+            "image": "https://manaiakalani.github.io/trefoil/og.png",
+            "isPartOf": { "@id": "https://manaiakalani.github.io/trefoil/#website" },
+            "codeRepository": "https://github.com/Manaiakalani/trefoil"
+          }
+        ]
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
